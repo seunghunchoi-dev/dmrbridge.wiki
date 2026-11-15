@@ -1,20 +1,20 @@
 처음 설치부터 휴대폰 연결까지 — 버전 0.1
 
-DMRBridge는 BrandMeister 등 DMR 마스터에 접속해 휴대폰(DVSwitch Mobile)과 음성을 이어 주는 Windows용 아마추어 무선 브리지 프로그램입니다.
+DVBridge는 BrandMeister 등 DMR 마스터에 접속해 휴대폰(DVSwitch Mobile)과 음성을 이어 주는 Windows용 아마추어 무선 브리지 프로그램입니다.
 
 > ⚠️ **먼저 읽어 주세요**  
-> DMRBridge는 아마추어 무선국 허가를 받은 분이 쓰는 프로그램입니다. 이 설명서의 콜사인·DMR ID·주소(`HL0EXM`, `4500000`, `192.168.0.10`, `203.0.113.25` 등)는 모두 **예시**입니다. 실제로는 본인의 값을 넣으세요.
+> DVBridge는 아마추어 무선국 허가를 받은 분이 쓰는 프로그램입니다. 이 설명서의 콜사인·DMR ID·주소(`HL0EXM`, `4500000`, `192.168.0.10`, `203.0.113.25` 등)는 모두 **예시**입니다. 실제로는 본인의 값을 넣으세요.
 
 ## 내려받기
 
-[Releases](../releases)에서 `DMRBridge-0.1-setup.exe`를 받아 설치하세요. 자연스러운 목소리는 `DMRBridge-voicepack-0.1-setup.exe`(선택), 보코더는 직접 구해야 합니다 — [[추가 설치|2.-설치하기]] 참고.
+[Releases](../releases)에서 `DVBridge-0.1-setup.exe`를 받아 설치하세요. 자연스러운 목소리는 `DVBridge-voicepack-0.1-setup.exe`(선택), 보코더는 직접 구해야 합니다 — [[추가 설치|2.-설치하기]] 참고.
 
 ## 함께 쓰는 클라이언트
 
-DMRBridge 서버 전용 클라이언트도 함께 만들었습니다 (MIT).
+DVBridge 서버 전용 클라이언트도 함께 만들었습니다 (MIT).
 
-- **안드로이드판**: [dmrbridge-client-android](https://github.com/seunghunchoi-dev/dmrbridge-client-android) — `DMRBridgeClient-0.4.apk`
-- **PC판 (Windows)**: [dmrbridge-client-pc](https://github.com/seunghunchoi-dev/dmrbridge-client-pc) — `DMRBridgeClient-0.4-setup.exe`
+- **안드로이드판**: [dvbridge-client-android](https://github.com/seunghunchoi-dev/dvbridge-client-android) — `DVBridgeClient-0.5.apk`
+- **PC판 (Windows)**: [dvbridge-client-pc](https://github.com/seunghunchoi-dev/dvbridge-client-pc) — `DVBridgeClient-0.5-setup.exe`
 
 ## 차례
 
@@ -35,7 +35,7 @@ DMRBridge 서버 전용 클라이언트도 함께 만들었습니다 (MIT).
 15. [[백업·업데이트·제거|15.-백업·업데이트·제거]]
 16. [[문제가 생겼을 때|16.-문제가-생겼을-때]]
 
-인쇄용 PDF는 설치 폴더의 `사용 설명서.pdf`(시작 메뉴 → DMRBridge → 사용 설명서)에도 들어 있습니다.
+인쇄용 PDF는 설치 폴더의 `사용 설명서.pdf`(시작 메뉴 → DVBridge → 사용 설명서)에도 들어 있습니다.
 
 ---
-DMRBridge — 최초 제작: 최승훈 (6K2KZR) · MIT License
+DVBridge — 최초 제작: 최승훈 (6K2KZR) · MIT License
