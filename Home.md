@@ -1,5 +1,3 @@
-# DMRBridge 사용 설명서
-
 처음 설치부터 휴대폰 연결까지 — 버전 0.1
 
 DMRBridge는 BrandMeister 등 DMR 마스터에 접속해 휴대폰(DVSwitch Mobile)과 음성을 이어 주는 Windows용 아마추어 무선 브리지 프로그램입니다.
