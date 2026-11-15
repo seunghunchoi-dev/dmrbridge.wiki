@@ -13,8 +13,8 @@ DVBridge는 BrandMeister 등 DMR 마스터에 접속해 휴대폰(DVSwitch Mobil
 
 DVBridge 서버 전용 클라이언트도 함께 만들었습니다 (MIT).
 
-- **안드로이드판**: [dvbridge-client-android](https://github.com/seunghunchoi-dev/dvbridge-client-android) — `DVBridgeClient-0.5.apk`
-- **PC판 (Windows)**: [dvbridge-client-pc](https://github.com/seunghunchoi-dev/dvbridge-client-pc) — `DVBridgeClient-0.5-setup.exe`
+- **안드로이드판**: [dvbridge-client-android](https://github.com/seunghunchoi-dev/dvbridge-client-android) — [최신 릴리스](https://github.com/seunghunchoi-dev/dvbridge-client-android/releases/latest)
+- **PC판 (Windows)**: [dvbridge-client-pc](https://github.com/seunghunchoi-dev/dvbridge-client-pc) — [최신 릴리스](https://github.com/seunghunchoi-dev/dvbridge-client-pc/releases/latest)
 
 ## 차례
 
