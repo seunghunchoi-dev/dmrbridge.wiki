@@ -9,6 +9,13 @@ DMRBridge는 BrandMeister 등 DMR 마스터에 접속해 휴대폰(DVSwitch Mobi
 
 [Releases](../releases)에서 `DMRBridge-0.1-setup.exe`를 받아 설치하세요. 자연스러운 목소리는 `DMRBridge-voicepack-0.1-setup.exe`(선택), 보코더는 직접 구해야 합니다 — [[추가 설치|2.-설치하기]] 참고.
 
+## 함께 쓰는 클라이언트
+
+DMRBridge 서버 전용 클라이언트도 함께 만들었습니다 (MIT).
+
+- **안드로이드판**: [dmrbridge-client-android](https://github.com/seunghunchoi-dev/dmrbridge-client-android) — `DMRBridgeClient-0.4.apk`
+- **PC판 (Windows)**: [dmrbridge-client-pc](https://github.com/seunghunchoi-dev/dmrbridge-client-pc) — `DMRBridgeClient-0.4-setup.exe`
+
 ## 차례
 
 1. [[준비물|1.-준비물]]
